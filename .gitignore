@@ -1,0 +1,6 @@
+__pycache__/
+*.png
+*.csv
+*.txt
+*.log
+.env
